@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #a491d2; /* Ungu soft */
+    --secondary-color: #ffffff;
+    --gradient-start: #d1c4e9; /* Ungu muda */
+    --gradient-end: #a491d2;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --rounded-corner: 15px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: var(--text-color);
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+    box-shadow: var(--shadow);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: var(--secondary-color) !important;
+}
+
+.nav-link {
+    color: var(--secondary-color) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+.banner {
+    background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+    padding: 5rem 0;
+    color: var(--secondary-color);
+}
+
+.section-title {
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.product-card {
+    border: none;
+    border-radius: var(--rounded-corner);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card .card-img-top {
+    border-top-left-radius: var(--rounded-corner);
+    border-top-right-radius: var(--rounded-corner);
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    background-color: var(--card-bg);
+}
+
+.product-card .card-title {
+    font-weight: 600;
+}
+
+.product-card .card-text {
+    font-size: 0.9rem;
+}
+
+.rating .bi-star-fill {
+    color: #ffc107;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #8e7ac5;
+}
+
+.form-control {
+    border-radius: var(--rounded-corner);
+    box-shadow: var(--shadow);
+    border: 1px solid #ddd;
+    padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(164, 145, 210, 0.25);
+    border-color: var(--primary-color);
+}
+
+.footer {
+    background-color: #343a40;
+    color: var(--secondary-color);
+    padding: 2rem 0;
+}
+
+.footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.sidebar {
+    background: linear-gradient(180deg, var(--gradient-start), var(--gradient-end));
+}
+
+.sidebar .nav-link {
+    color: var(--text-color) !important;
+}
+
+.sidebar .nav-link.active, .sidebar .nav-link:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color) !important;
+}
+
+.category-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

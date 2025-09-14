@@ -1,0 +1,116 @@
+
+## 📂 Struktur Folder
+
+## 🎨 Desain Halaman
+
+### 1. **Halaman Depan (index.php) – User Pilih Barang**
+
+* Navbar: Logo toko, menu *Home, Produk, Daftar, Login*
+* Grid produk (pakai Bootstrap `card`)
+* Tiap produk tampil: gambar (G1–G5), nama produk, harga, tombol **Tambah ke Keranjang**
+* Footer sederhana
+
+**Alur:**
+`Pilih Barang ➝ Checkout ➝ (jika belum daftar: Register/Login ➝ Checkout selesai)`
+
+---
+
+### 2. **Halaman Pendaftaran (register.php)**
+
+* Form Bootstrap sederhana:
+
+  * Nama lengkap
+  * Email
+  * Password & Konfirmasi Password
+  * Alamat
+  * No. HP
+  * Tombol **Daftar**
+
+---
+
+### 3. **Halaman Checkout (checkout.php)**
+
+* Menampilkan ringkasan keranjang belanja
+* Tabel daftar produk yang dipilih (gambar, nama, jumlah, harga total)
+* Form alamat pengiriman & metode pembayaran
+* Tombol **Konfirmasi Pesanan**
+
+---
+
+### 4. **Halaman Admin (admin.php)**
+
+* Sidebar menu: *Dashboard, Kelola Produk, Kelola User, Lihat Pesanan*
+* Tampilan tabel Bootstrap untuk data produk, user, dan pesanan
+* Form tambah/edit produk (upload gambar G1–G5)
+
+---
+
+## 🖼️ Sketsa Layout (Wireframe)
+
+### 🔹 Halaman Depan (User)
+
+```
++------------------------------------------------------+
+| Logo Toko | Home | Produk | Daftar | Login           |
++------------------------------------------------------+
+|   [G1.jpg]  Nama Produk 1  Rp    [Beli]        |
+|   [G2.jpg]  Nama Produk 2  Rp xx.xxx   [Beli]        |
+|   [G3.jpg]  Nama Produk 3  Rp xx.xxx   [Beli]        |
+|   [G4.jpg]  Nama Produk 4  Rp xx.xxx   [Beli]        |
+|   [G5.jpg]  Nama Produk 5  Rp xx.xxx   [Beli]        |
++------------------------------------------------------+
+|                   © 2025 Toko Online                 |
++------------------------------------------------------+
+```
+
+### 🔹 Halaman Pendaftaran
+
+```
++-------------------------------------+
+| Form Daftar                         |
+| ----------------------------------  |
+| Nama Lengkap: [...........]         |
+| Email:        [...........]         |
+| Password:     [...........]         |
+| Konfirmasi:   [...........]         |
+| Alamat:       [...........]         |
+| No HP:        [...........]         |
+| [ Daftar ]                          |
++-------------------------------------+
+```
+
+### 🔹 Halaman Checkout
+
+```
++------------------------------------------+
+| Keranjang Belanja                        |
+| ---------------------------------------  |
+| Gambar | Nama Produk | Jumlah | Harga     |
+| -------|-------------|--------|-----------|
+| G1.jpg | Produk 1    |   2    | Rp xxx    |
+| G2.jpg | Produk 2    |   1    | Rp xxx    |
+| ---------------------------------------  |
+| Total Harga: Rp xxx                      |
++------------------------------------------+
+| Alamat Pengiriman: [...........]         |
+| Metode Bayar: [COD / Transfer]           |
+| [ Konfirmasi Pesanan ]                   |
++------------------------------------------+
+```
+
+### 🔹 Halaman Admin
+
+```
++-------------------------------------------+
+| Sidebar: Dashboard | Produk | User | Order |
++-------------------------------------------+
+| Kelola Produk                            |
+| ---------------------------------------- |
+| [Tambah Produk]                          |
+| Tabel Produk:                            |
+| ID | Nama | Harga | Stok | Gambar | Aksi |
++-------------------------------------------+
+```
+
+---
+
